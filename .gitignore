@@ -1,0 +1,7 @@
+*.log
+*.tar.gz
+*.part
+__pycache__/
+data/
+data_emb/
+data_processed/
